@@ -22,7 +22,8 @@ PAGES = {"arcade.html": "arcade",
          "nes.html": "nes", "autres-groupes.html": "nes_autres snes_autres", "snes.html": "snes", "n64.html": "n64",
          "gb.html": "gb", "gba.html": "gba", "gamecube.html": "gamecube",
          "ps1.html": "ps1", "ps2.html": "ps2",
-         "mastersystem.html": "mastersystem", "megadrive.html": "megadrive", "soutiens.html": "soutiens"}
+         "mastersystem.html": "mastersystem", "megadrive.html": "megadrive", "soutiens.html": "soutiens",
+         "recompilation.html": "pc"}
 # les pages sans fiches (accueil, constructeurs) : seulement dans le sitemap
 AUTRES = ["index.html", "nintendo.html", "sony.html", "sega.html"]
 ADRESSE = "https://sildarul.github.io/"

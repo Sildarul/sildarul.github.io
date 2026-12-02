@@ -838,3 +838,20 @@ a:hover { text-decoration: underline; }
     .echelle-fr.m2::before { content: "Si ça manque — "; font-weight: 400; }
     .echelle-fr.m3::before { content: "En dernier recours — "; font-weight: 400; }
 }
+
+/* ---------------------------------------------------------------- */
+/* LA TUILE PC (RECOMPILATION)                                      */
+/* ---------------------------------------------------------------- */
+.photo-pc { --lueur: rgba(68, 215, 96, 0.32); }
+.machine .photo-pc img { max-height: 104px; }
+.machine.machine-pc:hover { border-color: #44d760; background-color: rgba(68, 215, 96, 0.08); }
+.machine .machine-sous {
+    margin: -4px 0 8px 0;
+    color: #44d760;
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+.logo-chapeau.logo-pc { height: auto; -webkit-mask-image: none; mask-image: none; filter: drop-shadow(0 0 18px rgba(68, 215, 96, 0.35)); }

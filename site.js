@@ -159,6 +159,7 @@ function remplir() {
         const soutiens = liste.filter(function (p) { return p.etat === "soutien"; }).length;
         compte.textContent = !liste.length ? "En préparation"
             : soutiens === liste.length ? liste.length + " traductions pour les soutiens"
+            : !dispo ? liste.length + (liste.length > 1 ? " projets en chantier" : " projet en chantier")
             : liste.length + (liste.length > 1 ? " projets, dont " : " projet, dont ") + dispo
               + (dispo > 1 ? " téléchargeables" : " téléchargeable");
     }
