@@ -757,8 +757,8 @@ const PROJETS = [
   // ---- PC : recompilations (chantiers, montres avant d'etre finis) ----
   { titre: "Naruto : Gekitou Ninja Taisen! 4", machine: "pc", etat: "chantier",
     genre: "Recompilation PC", note: "Depuis la GameCube", image: "assets/banner_pc_naruto_4.jpg", lien: "" },
-  { titre: "Naruto Shippuden : Clash of Ninja Revolution 3", machine: "pc", etat: "chantier",
-    genre: "Recompilation PC", note: "Depuis la Wii", image: "assets/banner_pc_naruto_shippuden.jpg", lien: "" },
+  { titre: "Naruto Shippuden : Gekitou Ninja Taisen! Special", machine: "pc", etat: "chantier",
+    genre: "Recompilation PC", note: "Depuis la Wii, sorti seulement au Japon", image: "assets/banner_pc_naruto_shippuden.jpg", lien: "" },
   { titre: "Yoshi's Woolly World", machine: "pc", etat: "chantier",
     genre: "Recompilation PC", note: "Depuis la Wii U", image: "assets/banner_pc_yoshi_woolly_world.jpg", lien: "" },
   { titre: "Dead Space Extraction", machine: "pc", etat: "chantier",
