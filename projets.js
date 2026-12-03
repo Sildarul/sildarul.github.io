@@ -821,8 +821,6 @@ const PROJETS = [
     genre: "Traduction FR", note: "Naruto Shippuden : Gekitou Ninja Taisen! Special, EX, EX2 et EX3 réunis", image: "assets/banner_wii_narutowii.jpg", lien: "" },
   { titre: "Bleach : Versus Crusade", machine: "wii", etat: "encours",
     genre: "Traduction FR", note: "Avec Bleach : Hakujin Kirameku Rondo", image: "assets/banner_wii_bleachwii.jpg", lien: "" },
-  { titre: "Dragon Ball : Tenkaichi Daibouken", machine: "wii", etat: "encours",
-    genre: "Traduction FR", image: "assets/banner_wii_dbtenkaichi.jpg", lien: "" },
   { titre: "Castlevania Judgment", machine: "wii", etat: "encours",
     genre: "Traduction FR", image: "assets/banner_wii_cvjudg.jpg", lien: "" },
   { titre: "Mystic Nights", machine: "ps2", etat: "encours",
