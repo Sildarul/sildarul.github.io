@@ -264,7 +264,7 @@ function filtres(grille, liste) {
 const MARQUES = {
     nes:      ["nes", "nes_autres"],
     autres:   ["nes_autres", "snes_autres"],
-    nintendo: ["nes", "nes_autres", "snes", "snes_autres", "n64", "gb", "gba", "gamecube"],
+    nintendo: ["nes", "nes_autres", "snes", "snes_autres", "n64", "gb", "gba", "gamecube", "wii"],
     sony:     ["ps1", "ps2"],
     sega:     ["mastersystem", "megadrive"]
 };

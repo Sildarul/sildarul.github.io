@@ -855,3 +855,12 @@ a:hover { text-decoration: underline; }
     text-transform: uppercase;
 }
 .logo-chapeau.logo-pc { height: auto; -webkit-mask-image: none; mask-image: none; filter: drop-shadow(0 0 18px rgba(68, 215, 96, 0.35)); }
+
+/* les tuiles sans photo : Wii et PC Engine */
+.logo-wii { font-size: 64px; font-style: normal !important; font-weight: 800 !important; color: #e8eef3; letter-spacing: -1px; font-family: "Arial Rounded MT Bold", "Segoe UI", sans-serif; }
+.logo-pce { font-size: 32px; color: #e4262e; text-shadow: 0 3px 0 rgba(0, 0, 0, 0.4); }
+.logo-pce small { color: #f7f1e7; }
+/* l'accueil : sept tuiles, quatre par rangee */
+@media (min-width: 1001px) {
+    .machines.quatre { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
