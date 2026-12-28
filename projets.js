@@ -830,6 +830,12 @@ const PROJETS = [
   { titre: "Venom / Spider-Man : Separation Anxiety", machine: "snes", etat: "disponible",
     genre: "Traduction FR", note: "Acclaim 1995", image: "assets/banner_snes_separation_anxiety.jpg",
     lien: "https://drive.google.com/file/d/1GOhxxvdZxJ_TMjvQrZpo1OyIMWySEZaa/view?usp=sharing" },
+  { titre: "Pop'n TwinBee", machine: "snes", etat: "disponible",
+    genre: "Traduction FR", note: "Konami 1993", image: "assets/banner_snes_popn_twinbee.jpg",
+    lien: "https://drive.google.com/file/d/1d3HrwSbTsee2tKFP88YbgbjCQY9mygJx/view?usp=sharing" },
+  { titre: "Mickey to Donald : Magical Adventure 3", machine: "snes", etat: "disponible",
+    genre: "Traduction FR", note: "Capcom 1995, avec l'aide du patch anglais de RPGone", image: "assets/banner_snes_mickey_to_donald.jpg",
+    lien: "https://drive.google.com/file/d/1oTr9fBXCF0jD18VpVBCgYGUTCprruOLv/view?usp=sharing" },
 
   /* ====================== POUR LES SOUTIENS ======================= */
   /* Traductions reservees a ceux qui soutiennent sur Ko-fi. Le lien est
