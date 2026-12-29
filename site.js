@@ -95,6 +95,12 @@ function fiche(p) {
         carte.appendChild(corps);
         return carte;
     }
+    const cartes = p.etat === "disponible" ? langues(p) : null;
+    if (cartes) {
+        corps.appendChild(cartes);
+        carte.appendChild(corps);
+        return carte;
+    }
     if (p.etat === "disponible" && p.lien) {
         bouton.className = "bouton actif";
         bouton.textContent = "Télécharger";
@@ -110,20 +116,53 @@ function fiche(p) {
     return carte;
 }
 
-/* le sas : la chaine d'abord, le fichier ensuite */
-function sas(bouton, lien) {
+/* UN JEU EN PLUSIEURS LANGUES : lien_fr, lien_it... dans projets.js, avec
+   ver_fr, ver_it... pour la version. Une petite carte par langue dans le
+   grand cadre du jeu ; chacune passe par le meme sas. */
+const LANGUES = [["fr", "Français"], ["en", "Anglais"], ["es", "Espagnol"],
+                 ["it", "Italien"], ["de", "Allemand"]];
+
+function langues(p) {
+    const boite = document.createElement("div");
+    boite.className = "langues";
+    LANGUES.forEach(function (l) {
+        const lien = p["lien_" + l[0]];
+        if (!lien) return;
+        const carte = document.createElement("div");
+        carte.className = "langue";
+        const drapeau = document.createElement("span");
+        drapeau.className = "drapeau " + l[0];
+        const nom = document.createElement("strong");
+        nom.textContent = l[1];
+        const version = document.createElement("small");
+        version.textContent = p["ver_" + l[0]] || "";
+        const bouton = document.createElement("button");
+        bouton.className = "bouton actif";
+        bouton.textContent = "Télécharger";
+        bouton.setAttribute("aria-label", "Télécharger " + p.titre + " en " + l[1].toLowerCase());
+        bouton.addEventListener("click", function () { sas(bouton, lien, true); });
+        [drapeau, nom, version, bouton].forEach(function (x) { carte.appendChild(x); });
+        boite.appendChild(carte);
+    });
+    return boite.children.length ? boite : null;
+}
+
+/* le sas : la chaine d'abord, le fichier ensuite.
+   court = dans une petite carte, ou les longues phrases ne tiennent pas */
+function sas(bouton, lien, court) {
+    const patience = court ? "Merci ! " : "Merci ! Lien du patch dans ";
     if (bouton.dataset.enCours === "oui") return;
     bouton.dataset.enCours = "oui";
     window.open(CHAINE, "_blank", "noopener");
 
     let reste = ATTENTE;
     bouton.className = "bouton attente";
-    bouton.textContent = "Merci ! Lien du patch dans " + reste + " s";
+    bouton.textContent = patience + reste + " s";
 
     const horloge = setInterval(function () {
         reste = reste - 1;
         if (reste > 0) {
-            bouton.textContent = "Merci ! Lien du patch dans " + reste + " s";
+            bouton.textContent = patience + reste + " s";
             return;
         }
         clearInterval(horloge);
@@ -133,7 +172,7 @@ function sas(bouton, lien) {
         a.href = lien;
         a.target = "_blank";
         a.rel = "noopener";
-        a.textContent = "Télécharger le patch";
+        a.textContent = court ? "Prendre le patch" : "Télécharger le patch";
         bouton.replaceWith(a);
     }, 1000);
 }

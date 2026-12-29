@@ -129,6 +129,13 @@ qui le trouve dans le code source). C'est Ko-fi qui donne le fichier a
 ceux qui soutiennent.
 
 
+GRANDS CADRES ET PLUSIEURS LANGUES (page PS2, 29 decembre 2026)
+----------------------------------------------------------------------
+class="grille haute" dans la page : cadres trois fois plus hauts, avec des
+vignettes de 760 x 570. Pour un jeu en plusieurs langues, mettre lien_fr,
+ver_fr, lien_it, ver_it... a la place de « lien » : une carte par langue.
+
+
 AJOUTER UNE CONSOLE (par exemple la Mega Drive chez Sega)
 ----------------------------------------------------------------------
 1. Copier une page console existante (ps1.html par exemple), changer

@@ -540,6 +540,10 @@ a:hover { text-decoration: underline; }
     text-align: center;
 }
 
+/* les consoles qui ont peu de jeux : meme largeur, trois fois plus haut
+   (vignettes 760 x 570). Il suffit de la classe "haute" sur la grille. */
+.grille.haute .visuel { aspect-ratio: 760 / 570; }
+
 .visuel .banniere {
     position: absolute;
     top: 0;
@@ -661,6 +665,28 @@ a:hover { text-decoration: underline; }
     color: #f2c84f;
     cursor: default;
 }
+/* un jeu en plusieurs langues : une petite carte par langue */
+.langues { display: grid; gap: 8px; margin-top: 14px; }
+.langue {
+    display: grid;
+    grid-template-columns: 30px minmax(0, 1fr) 132px;
+    align-items: center;
+    column-gap: 11px;
+    padding: 8px 8px 8px 11px;
+    border: 1px solid #2a2530;
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.03);
+}
+.langue strong { grid-column: 2; grid-row: 1; font-size: 14px; line-height: 1.25; }
+.langue small  { grid-column: 2; grid-row: 2; font-size: 12px; color: #9a92a4; }
+.langue .bouton { grid-column: 3; grid-row: 1 / 3; box-sizing: border-box; margin: 0; padding: 9px 4px; font-size: 13px; letter-spacing: 0; }
+.drapeau { grid-column: 1; grid-row: 1 / 3; width: 30px; height: 20px; border-radius: 3px; }
+.drapeau.fr { background: linear-gradient(90deg, #1f3f9c 33.3%, #ffffff 33.3% 66.6%, #e0303a 66.6%); }
+.drapeau.it { background: linear-gradient(90deg, #12934a 33.3%, #ffffff 33.3% 66.6%, #d0303a 66.6%); }
+.drapeau.de { background: linear-gradient(#111111 33.3%, #dd1f1f 33.3% 66.6%, #ffce00 66.6%); }
+.drapeau.es { background: linear-gradient(#c8202a 25%, #ffc400 25% 75%, #c8202a 75%); }
+.drapeau.en { background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 40'%3E%3Cpath fill='%23012169' d='M0 0h60v40H0z'/%3E%3Cpath stroke='%23fff' stroke-width='8' d='M0 0l60 40M60 0L0 40'/%3E%3Cpath stroke='%23c8102e' stroke-width='3' d='M0 0l60 40M60 0L0 40'/%3E%3Cpath stroke='%23fff' stroke-width='13' d='M30 0v40M0 20h60'/%3E%3Cpath stroke='%23c8102e' stroke-width='7' d='M30 0v40M0 20h60'/%3E%3C/svg%3E") center / cover; }
+
 /* apres le compte a rebours : le lien du patch, bien visible */
 .bouton.pret {
     display: block;

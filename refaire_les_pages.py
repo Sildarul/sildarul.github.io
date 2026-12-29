@@ -31,6 +31,9 @@ LIBELLE = {"disponible": "Disponible", "encours": "En cours", "chantier": "En ch
            "soutien": "Soutiens"}
 BOUTON = {"disponible": "Télécharger", "encours": "En cours de traduction",
           "chantier": "En chantier", "soutien": "Débloquer sur Ko-fi"}
+# un jeu en plusieurs langues : lien_fr, lien_it... et ver_fr, ver_it...
+LANGUES = [("fr", "Français"), ("en", "Anglais"), ("es", "Espagnol"),
+           ("it", "Italien"), ("de", "Allemand")]
 ORDRE = {"disponible": 0, "soutien": 0, "encours": 1, "chantier": 2}
 
 
@@ -71,6 +74,14 @@ def fiche(p):
     if etat == "soutien" and p.get("lien"):
         L.append('          <a class="bouton soutien" href="%s" target="_blank" rel="noopener">%s</a>'
                  % (html.escape(p["lien"]), BOUTON[etat]))
+    elif etat == "disponible" and any(p.get("lien_" + c) for c, _ in LANGUES):
+        L.append('          <div class="langues">')
+        for c, nom in LANGUES:
+            if p.get("lien_" + c):
+                L.append('            <div class="langue"><span class="drapeau %s"></span><strong>%s</strong>'
+                         '<small>%s</small><a class="bouton actif" href="%s" rel="noopener">Télécharger</a></div>'
+                         % (c, nom, html.escape(p.get("ver_" + c, "")), html.escape(p["lien_" + c])))
+        L.append('          </div>')
     elif etat == "disponible" and p.get("lien"):
         L.append('          <a class="bouton actif" href="%s" rel="noopener">%s</a>'
                  % (html.escape(p["lien"]), BOUTON[etat]))

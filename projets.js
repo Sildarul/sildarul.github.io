@@ -17,6 +17,8 @@
        note:     "une phrase",      facultatif, s'affiche sous le titre
        image:    "assets/xxx.jpg",  facultatif ; sans image, une tuile
                                     dessinee avec le titre est generee
+       lien_fr, ver_fr : a la place de lien, pour un jeu en plusieurs langues
+                (fr, en, es, it, de) : une carte par langue, avec sa version
        lien:     "https://..."      le telechargement ; laisse vide tant
                                     que ce n'est pas sorti
      },
@@ -861,14 +863,27 @@ const PROJETS = [
 
   /* ============== AUTRES CONSOLES (gb, gamecube, ps1, ps2...) ============== */
   { titre: "Haunting Ground", machine: "ps2", etat: "disponible",
-    genre: "Traduction FR", image: "assets/banner_haunting_ground.jpg",
-    note: "PlayStation 2",
+    genre: "Correctif", image: "assets/banner_ps2_haunting_haut.jpg",
+    note: "Corrige une faute de français sur une texture (version européenne du jeu)",
     lien: "https://drive.google.com/file/d/1cT3uTXQ7OOCK5Dex2r3xnNNTU_415mon/view?usp=sharing" },
 
-  { titre: "Resident Evil Outbreak File #1 et #2", machine: "ps2", etat: "disponible",
-    genre: "Traduction FR", image: "assets/banner_outbreak.jpg",
-    note: "PlayStation 2",
-    lien: "https://drive.google.com/file/d/1ngqfOuKsUAwxgQLAz_AA1oaISSJZbby9/view?usp=drive_link" },
+  { titre: "Resident Evil Outbreak File #1", machine: "ps2", etat: "disponible",
+    genre: "Traduction en 5 langues", image: "assets/banner_ps2_outbreak1_haut.jpg",
+    note: "Patch pour l'ISO japonaise d'origine (SLPM-65428), avec Delta Patcher",
+    ver_fr: "Version 24.13", lien_fr: "https://drive.google.com/file/d/10HQi5Sd33xsq3S6qVoAPeUNlfAe8YCWl/view?usp=sharing",
+    ver_en: "Version d'essai 18", lien_en: "https://drive.google.com/file/d/13TSStMssLPZsce7pM0c0LM0QA3RngfGU/view?usp=sharing",
+    ver_es: "Version d'essai 27", lien_es: "https://drive.google.com/file/d/1vedhtNydpyunzDlAxGo_hh5O-05aYfjL/view?usp=sharing",
+    ver_it: "Version d'essai 26", lien_it: "https://drive.google.com/file/d/1OkKR_7J4RKIVO_67EeUChA_ugv08JDPF/view?usp=sharing",
+    ver_de: "Version d'essai 20", lien_de: "https://drive.google.com/file/d/1hHD-eMBG58WpIVNF7WwVZra_MrUcbWrx/view?usp=sharing" },
+
+  { titre: "Resident Evil Outbreak File #2", machine: "ps2", etat: "disponible",
+    genre: "Traduction en 5 langues", image: "assets/banner_ps2_outbreak2_haut.jpg",
+    note: "Patch pour l'ISO japonaise d'origine (SLPM-65692), avec Delta Patcher",
+    ver_fr: "Version 15.13", lien_fr: "https://drive.google.com/file/d/1xELRaGwvvvLdmTihz-eIzETaHJ9DojIL/view?usp=sharing",
+    ver_en: "Version d'essai 17", lien_en: "https://drive.google.com/file/d/1EpSjVjQoCUD5pUtDRey3GWe2VQsulV4n/view?usp=sharing",
+    ver_es: "Version d'essai 20", lien_es: "https://drive.google.com/file/d/1V-mg4ob5FS46c_GX6MOoGhcoWTjcxYbi/view?usp=sharing",
+    ver_it: "Version d'essai 19", lien_it: "https://drive.google.com/file/d/1NNJ9DrtAk_4mXB48mAOkx-t4s3aMP_M6/view?usp=sharing",
+    ver_de: "Version d'essai 21", lien_de: "https://drive.google.com/file/d/1Cqn0DOA7oHSP6j-AagB2maoYPehNgH9-/view?usp=sharing" },
 
   { titre: "Resident Evil Gaiden", machine: "gb", etat: "encours",
     genre: "Traduction FR", image: "assets/banner_gaiden.png",
@@ -944,9 +959,7 @@ const PROJETS = [
   { titre: "Castlevania Judgment", machine: "wii", etat: "encours",
     genre: "Traduction FR", image: "assets/banner_wii_cvjudg.jpg", lien: "" },
   { titre: "Mystic Nights", machine: "ps2", etat: "encours",
-    genre: "Traduction FR", image: "assets/banner_ps2_mystic.jpg", lien: "" },
-  { titre: "Resident Evil Outbreak 1 et 2", machine: "ps2", etat: "encours",
-    genre: "Traduction FR", image: "assets/banner_ps2_reoutbreak.jpg", lien: "" },
+    genre: "Traduction FR", image: "assets/banner_ps2_mystic_haut.jpg", lien: "" },
   { titre: "Densetsu no Stafy", machine: "gba", etat: "encours",
     genre: "Traduction FR", image: "assets/banner_gba_stafy.jpg", lien: "" },
   { titre: "Metal Slug Advance", machine: "gba", etat: "encours",
