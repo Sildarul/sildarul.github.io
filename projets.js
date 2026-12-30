@@ -19,6 +19,8 @@
                                     dessinee avec le titre est generee
        lien_fr, ver_fr : a la place de lien, pour un jeu en plusieurs langues
                 (fr, en, es, it, de) : une carte par langue, avec sa version
+       besoin, besoin_nom, besoin_lien : facultatifs, ce qu'il faut avoir
+                avant (le programme d'un autre), avec le lien officiel
        lien:     "https://..."      le telechargement ; laisse vide tant
                                     que ce n'est pas sorti
      },
@@ -972,6 +974,13 @@ const PROJETS = [
     genre: "Traduction FR", image: "assets/banner_pcengine_dbzidai.jpg", lien: "" },
 
   // ---- PC : recompilations (chantiers, montres avant d'etre finis) ----
+  // Dante's Inferno : seulement son ajout (turbo de B). Le portage Hell's Gate est de florinp93.
+  { titre: "Dante's Inferno", machine: "pc", etat: "disponible",
+    genre: "Turbo du bouton B", image: "assets/banner_pc_dante_s_inferno.jpg",
+    besoin: "Il te faut d'abord Hell's Gate, le portage PC de florinp93, et ton propre jeu Xbox 360",
+    besoin_nom: "Télécharger Hell's Gate", besoin_lien: "https://github.com/florinp93/hells-gate-recomp/releases",
+    note: "Mon ajout : tu gardes B enfoncé au lieu de le marteler sur les portes, les coffres et les fontaines. J'ai aussi corrigé le français du lanceur, c'est déjà dans la version officielle.",
+    lien: "https://github.com/Sildarul/dantes-inferno-mods" },
   { titre: "Naruto : Gekitou Ninja Taisen! 4", machine: "pc", etat: "chantier",
     genre: "Recompilation PC", note: "Depuis la GameCube", image: "assets/banner_pc_naruto_4.jpg", lien: "" },
   { titre: "Naruto Shippuden : Gekitou Ninja Taisen! Special", machine: "pc", etat: "chantier",

@@ -69,6 +69,11 @@ def fiche(p):
         L.append('          <p class="titre-fr">%s</p>' % html.escape(p["fr"]))
     if p.get("genre"):
         L.append('          <p class="genre">%s</p>' % html.escape(p["genre"]))
+    if p.get("besoin"):
+        v = ""
+        if p.get("besoin_lien"):
+            v = ' <a href="%s" rel="noopener">%s</a>' % (html.escape(p["besoin_lien"]), html.escape(p.get("besoin_nom", "Voir")))
+        L.append('          <p class="note">%s.%s</p>' % (html.escape(p["besoin"]), v))
     if p.get("note"):
         L.append('          <p class="note">%s</p>' % html.escape(p["note"]))
     if etat == "soutien" and p.get("lien"):

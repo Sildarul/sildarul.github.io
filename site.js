@@ -74,6 +74,21 @@ function fiche(p) {
         g.textContent = p.genre;
         corps.appendChild(g);
     }
+    /* ce qu'il faut avoir avant : le programme d'un autre, lien officiel */
+    if (p.besoin) {
+        const b = document.createElement("p");
+        b.className = "note";
+        b.textContent = p.besoin + ". ";
+        if (p.besoin_lien) {
+            const v = document.createElement("a");
+            v.href = p.besoin_lien;
+            v.target = "_blank";
+            v.rel = "noopener";
+            v.textContent = p.besoin_nom || "Voir";
+            b.appendChild(v);
+        }
+        corps.appendChild(b);
+    }
     if (p.note) {
         const n = document.createElement("p");
         n.className = "note";
